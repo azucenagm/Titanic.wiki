@@ -17,7 +17,7 @@ Informe generado por R-Studio
 ## Documento HMTL
 Informe generado por R-Studio
 
-## practica2.Rmd
+## practica2-v2.Rmd
 Código en R para generar el informe
 
 ## titanic.test.csv
@@ -31,3 +31,6 @@ Fichero de training
 
 ## uoc_header.html
 Cabecera para el informe en html
+
+## Entrega preliminar
+Este directorio se ha almacenado la versión beta
